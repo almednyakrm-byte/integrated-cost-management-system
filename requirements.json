@@ -1,0 +1,35 @@
+{
+  "project_name": "نظام إدارة التكاليف المتكامل (تتبع، إدارة، تقرير)",
+  "project_type": "erp",
+  "color_palette": "slate-900 and indigo-500",
+  "modules": [
+    "التكاليف",
+    "التقارير",
+    "التتبع"
+  ],
+  "pages": [
+    "index",
+    "login",
+    "register",
+    "list_costs",
+    "view_report",
+    "track_expenses"
+  ],
+  "permissions": {
+    "guest": [
+      "login",
+      "register"
+    ],
+    "user": [
+      "index",
+      "list_costs",
+      "view_report"
+    ],
+    "admin": [
+      "index",
+      "list_costs",
+      "view_report",
+      "track_expenses"
+    ]
+  }
+}
